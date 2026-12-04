@@ -621,7 +621,7 @@ export const ServiceFranceHome: React.FC<ServiceFranceHomeProps> = ({
         </button>
       </div>
 
-      {/* 5. ÉCOSYSTÈME LOGICIEL ALPHABETTE — SOUVERAINETÉ MISTRAL AI & LE BOUQUET */}
+      {/* 5. ÉCOSYSTÈME LOGICIEL ALPHABETTE — SOUVERAINETÉ MISTRAL AI */}
       <div className="max-w-7xl mx-auto bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white rounded-3xl p-6 sm:p-8 border-2 border-indigo-500/40 shadow-2xl relative overflow-hidden">
         <div className="absolute top-0 right-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
 
