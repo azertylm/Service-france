@@ -38,13 +38,9 @@ export const AlphabettePricingModal: React.FC<AlphabettePricingModalProps> = ({ 
               <div className="text-2xl font-extrabold text-slate-900">15 € par an</div>
               <div className="text-base text-slate-600">Service France seule.</div>
             </div>
-            <div className="rounded-xl border-2 border-emerald-600 p-4">
-              <div className="text-2xl font-extrabold text-emerald-700">40 € par an</div>
-              <div className="text-base text-slate-600">Toutes les applications Alphabette.</div>
-            </div>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed">
-            Tarifs prévus, TTC, avec 7 jours d'essai. Les fonctions d'intelligence artificielle utilisent votre propre
+            Tarif prévu, TTC, avec 7 jours d'essai. Les fonctions d'intelligence artificielle utilisent votre propre
             clé : leur coût vous est facturé directement par le fournisseur d'IA que vous choisissez.
           </p>
           <div className="flex flex-wrap gap-2 pt-1">

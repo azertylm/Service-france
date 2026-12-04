@@ -562,7 +562,7 @@ export default function App() {
         onClose={() => setIsKeychainOpen(false)}
       />
 
-      {/* Alphabette Official Pricing & Bouquet Modal */}
+      {/* Alphabette Official Pricing Modal */}
       <AlphabettePricingModal
         isOpen={isPricingOpen}
         onClose={() => setIsPricingOpen(false)}

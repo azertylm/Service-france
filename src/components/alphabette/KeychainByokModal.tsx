@@ -151,7 +151,7 @@ export const KeychainByokModal: React.FC<KeychainByokModalProps> = ({
           <div className="leading-relaxed font-medium">
             {STATIQUE
               ? "Les analyses par IA utilisent votre propre clé : c'est le fournisseur choisi qui facture vos consommations, au prix public. Mistral AI (France) propose une formule gratuite, sans carte bancaire."
-              : "« Vous réglez à Alphabette uniquement l'accès au service logiciel (15 € ou 40 €/an). Vos consommations d'IA sont facturées directement à prix coûtant par le fournisseur choisi. »"}
+              : "« Vous réglez à Alphabette uniquement l'accès au service logiciel (15 €/an). Vos consommations d'IA sont facturées directement à prix coûtant par le fournisseur choisi. »"}
           </div>
         </div>
 
@@ -280,7 +280,7 @@ export const KeychainByokModal: React.FC<KeychainByokModalProps> = ({
                 }}
                 className="px-3 py-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold rounded-xl text-xs whitespace-nowrap transition-colors"
               >
-                Voir la grille (15€ / 40€)
+                Voir le tarif (15 €/an)
               </button>
             </div>
           )}

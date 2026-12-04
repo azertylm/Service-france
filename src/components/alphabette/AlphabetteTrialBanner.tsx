@@ -84,8 +84,8 @@ export const AlphabetteTrialBanner: React.FC<AlphabetteTrialBannerProps> = ({
             </span>
             <span className="font-bold text-slate-900">
               {access.effectiveTier === 'bouquet_integral'
-                ? 'Pass Bouquet Intégral Actif (Toutes les applications + IA Mistral managée)'
-                : 'Pass Bouquet BYOK Actif (Toutes les applications · Clé Mistral client)'}
+                ? 'Pass Intégral actif (IA Mistral managée)'
+                : 'Pass BYOK actif (clé Mistral personnelle)'}
             </span>
           </div>
 
@@ -134,7 +134,7 @@ export const AlphabetteTrialBanner: React.FC<AlphabetteTrialBannerProps> = ({
               onClick={onOpenPricing}
               className="text-[0.6875rem] font-bold text-indigo-700 hover:text-indigo-900"
             >
-              Voir les tarifs (15 € ou 40 € par an)
+              Voir le tarif (15 € par an)
             </button>
           </div>
         </div>
@@ -158,7 +158,7 @@ export const AlphabetteTrialBanner: React.FC<AlphabetteTrialBannerProps> = ({
             onClick={onOpenPricing}
             className="text-[0.6875rem] font-bold text-indigo-700 hover:text-indigo-900 underline"
           >
-            Voir les tarifs (15 € ou 40 € par an)
+            Voir le tarif (15 € par an)
           </button>
         </div>
       </div>
@@ -188,7 +188,7 @@ export const AlphabetteTrialBanner: React.FC<AlphabetteTrialBannerProps> = ({
               onClick={onOpenPricing}
               className="px-3 py-1 bg-slate-950 hover:bg-slate-900 text-white rounded-lg text-xs font-bold transition-all shadow-xs flex items-center gap-1.5"
             >
-              <span>Débloquer le Bouquet Alphabette</span>
+              <span>Voir le tarif Alphabette</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
@@ -223,7 +223,7 @@ export const AlphabetteTrialBanner: React.FC<AlphabetteTrialBannerProps> = ({
             onClick={onOpenPricing}
             className="text-[0.6875rem] font-bold text-amber-400 hover:text-amber-300 transition-colors"
           >
-            Tarifs Alphabette (15 € ou 40 € par an)
+            Tarif Alphabette (15 € par an)
           </button>
           <span className="text-slate-600 hidden sm:inline">•</span>
           <a
