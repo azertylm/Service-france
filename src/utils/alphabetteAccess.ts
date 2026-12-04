@@ -252,7 +252,7 @@ export function getAlphabetteAccessState() {
     providerCfg,
     hasAnyKey,
     quota,
-    legalNotice: "Vous réglez à Alphabette uniquement l'accès au service logiciel (15 € ou 40 €/an). Vos consommations d'IA sont facturées directement à prix coûtant par le fournisseur choisi.",
+    legalNotice: "Vous réglez à Alphabette uniquement l'accès au service logiciel (15 €/an par application). Vos consommations d'IA sont facturées directement à prix coûtant par le fournisseur choisi.",
   };
 }
 

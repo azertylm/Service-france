@@ -141,7 +141,7 @@ export const KeychainByokModal: React.FC<KeychainByokModalProps> = ({
           <p className="text-xs text-slate-300 mt-1 leading-relaxed">
             {STATIQUE
               ? "Ajoutez votre propre clé d'intelligence artificielle pour utiliser les analyses de cette application (contrats, courriers, comptes-rendus…). Elle reste enregistrée dans ce navigateur."
-              : "Configurez vos propres clés d'intelligence artificielle pour un accès illimité et direct sur toutes les applications du bouquet (Proxilien, Info Perso, Focus News, L'Œil de l'Atelier, Papier Papier, IA Débat)."}
+              : "Configurez vos propres clés d'intelligence artificielle pour un accès illimité et direct sur toutes les applications Alphabette (Proxilien, Info Perso, Focus News, L'Œil de l'Atelier, Papier Papier, IA Débat)."}
           </p>
         </div>
 
@@ -318,7 +318,7 @@ export const KeychainByokModal: React.FC<KeychainByokModalProps> = ({
         {/* Footer */}
         <div className="bg-slate-900 text-white px-6 py-3.5 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
           <span className="text-slate-400 text-xs">
-            ALPHABETTE · La Grande-Motte · Authentification unique bouquet
+            ALPHABETTE · La Grande-Motte · Authentification unique Alphabette
           </span>
           <a
             href="http://alphabette.fr"
