@@ -315,7 +315,7 @@ export const MistralByokModal: React.FC<MistralByokModalProps> = ({
                   Vous ne souhaitez pas gérer de clé API ?
                 </p>
                 <p className="text-[0.6875rem] text-amber-800">
-                  Tarifs prévus d'Alphabette : <strong>15 € par an</strong> pour une application, <strong>40 € par an</strong> pour toutes. L'IA utilise toujours votre propre clé.
+                  Tarif prévu d'Alphabette : <strong>15 € par an</strong> par application. L'IA utilise toujours votre propre clé.
                 </p>
               </div>
               <button

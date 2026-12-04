@@ -160,15 +160,15 @@ export const Header: React.FC<HeaderProps> = ({
                 </button>
               )}
 
-              {/* Tarifs & Bouquet Alphabette */}
+              {/* Tarif Alphabette */}
               {onOpenPricing && (
                 <button
                   onClick={onOpenPricing}
                   className="text-[0.6875rem] text-amber-300 bg-amber-900/70 hover:bg-amber-800/80 px-2.5 py-1 rounded-md border border-amber-500/50 flex items-center gap-1.5 transition-all font-bold shadow-xs active:scale-95"
-                  title="Tarifs Alphabette : 15 € par an, ou 40 € par an pour toutes les applications"
+                  title="Tarif Alphabette : 15 € par an par application"
                 >
                   <Crown className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Tarifs & Bouquet</span>
+                  <span>Tarif</span>
                 </button>
               )}
 
@@ -809,7 +809,7 @@ export const Header: React.FC<HeaderProps> = ({
                     className="p-2 bg-amber-950/60 hover:bg-amber-900/60 text-amber-300 font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 border border-amber-800/60"
                   >
                     <Crown className="w-3.5 h-3.5 text-amber-400" />
-                    <span>Tarifs (15 € · 40 €)</span>
+                    <span>Tarif (15 € / an)</span>
                   </button>
                 )}
               </div>

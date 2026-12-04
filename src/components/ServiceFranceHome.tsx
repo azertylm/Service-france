@@ -380,7 +380,7 @@ export const ServiceFranceHome: React.FC<ServiceFranceHomeProps> = ({
               className="px-3 py-1.5 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold rounded-xl border border-amber-200 flex items-center gap-1.5 transition-colors shadow-xs"
             >
               <Crown className="w-3.5 h-3.5 text-amber-600" />
-              <span>Bouquet & Tarifs</span>
+              <span>Tarif</span>
             </button>
           )}
         </div>
@@ -677,13 +677,13 @@ export const ServiceFranceHome: React.FC<ServiceFranceHomeProps> = ({
               <div className="bg-white/5 border border-amber-400/40 rounded-2xl p-3 space-y-1 bg-amber-500/10">
                 <div className="flex items-center gap-1.5 text-amber-300 font-bold text-xs">
                   <Crown className="w-4 h-4 text-amber-400" />
-                  <span>{membre ? `Membre : ${membre.prenom}` : 'Bouquet Alphabette'}</span>
+                  <span>{membre ? `Membre : ${membre.prenom}` : 'Alphabette'}</span>
                 </div>
                 <p className="text-[0.6875rem] text-amber-200 leading-snug">
                   {membre ? (
                     <>Vous êtes inscrit(e) avec un code d'invitation : l'accès à toutes les applications Alphabette vous est offert.</>
                   ) : (
-                    <>Tarif prévu : <strong>40 € par an</strong> pour toutes les applications Alphabette (15 € pour une seule). Vous avez un code d'invitation ? <a href={lienInscription()} className="underline font-bold">Inscription gratuite</a>.</>
+                    <>Tarif prévu : <strong>15 € par an</strong> par application Alphabette. Vous avez un code d'invitation ? <a href={lienInscription()} className="underline font-bold">Inscription gratuite</a>.</>
                   )}
                 </p>
               </div>
@@ -708,7 +708,7 @@ export const ServiceFranceHome: React.FC<ServiceFranceHomeProps> = ({
                 className="w-full py-2.5 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs rounded-xl flex items-center justify-center gap-2 transition-all shadow-md active:scale-95"
               >
                 <Crown className="w-4 h-4 text-slate-950" />
-                <span>Grille Tarifaire & Bouquet</span>
+                <span>Tarif (15 € / an)</span>
               </button>
             )}
 

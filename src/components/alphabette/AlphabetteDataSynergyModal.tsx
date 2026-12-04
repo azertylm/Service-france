@@ -96,7 +96,7 @@ export const AlphabetteDataSynergyModal: React.FC<AlphabetteDataSynergyModalProp
             );
             count++;
           }
-          setImportStatus(`Succès : ${count} modules synchronisés depuis le Bouquet Alphabette !`);
+          setImportStatus(`Succès : ${count} modules synchronisés depuis vos applications Alphabette !`);
           setTimeout(() => {
             window.location.reload();
           }, 1500);
@@ -127,7 +127,7 @@ export const AlphabetteDataSynergyModal: React.FC<AlphabetteDataSynergyModalProp
               <Database className="w-4 h-4" />
             </span>
             <span className="text-[0.6875rem] font-black uppercase tracking-wider text-blue-300">
-              Synergie des Données & Bouquet Alphabette
+              Synergie des données Alphabette
             </span>
           </div>
 
@@ -205,10 +205,10 @@ export const AlphabetteDataSynergyModal: React.FC<AlphabetteDataSynergyModalProp
           <div className="p-5 rounded-2xl bg-gradient-to-r from-amber-500/10 via-indigo-500/10 to-amber-500/10 border border-amber-300/60 space-y-2">
             <div className="flex items-center gap-2 text-amber-900 font-bold text-xs">
               <Crown className="w-4 h-4 text-amber-600" />
-              <span>Pourquoi choisir le Bouquet Alphabette complet ?</span>
+              <span>Pourquoi relier vos applications Alphabette ?</span>
             </div>
             <p className="text-[0.6875rem] text-slate-600 leading-relaxed">
-              En souscrivant au <strong>Pass Bouquet Alphabette</strong> (40 € par an, tarif prévu), toutes les applications de la suite communiquent nativement : vos quittances créées sur AutoBailleur alimentent votre décodeur de droits sociaux, et vos contestations ANTAI se lient automatiquement à vos courriers PlumeCitoyenne.
+              Avec un abonnement à chaque application (15 € par an et par application, tarif prévu), les applications que vous utilisez communiquent entre elles : vos quittances créées sur AutoBailleur alimentent votre décodeur de droits sociaux, et vos contestations ANTAI se lient automatiquement à vos courriers PlumeCitoyenne.
             </p>
             {onOpenPricing && (
               <button
@@ -219,7 +219,7 @@ export const AlphabetteDataSynergyModal: React.FC<AlphabetteDataSynergyModalProp
                 }}
                 className="text-xs font-bold text-indigo-700 hover:text-indigo-900 flex items-center gap-1 pt-1"
               >
-                <span>Découvrir la grille tarifaire du Bouquet</span>
+                <span>Voir le tarif (15 € / an par application)</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             )}

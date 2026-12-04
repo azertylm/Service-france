@@ -64,10 +64,6 @@ export const AlphabetteQuotaExceededModal: React.FC<AlphabetteQuotaExceededModal
                 <span className="w-2 h-2 rounded-full bg-amber-500" />
                 <span>Formule application unique : 15 € / an</span>
               </li>
-              <li className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-indigo-600" />
-                <span>Bouquet complet Alphabette : 40 € / an (Toutes les apps)</span>
-              </li>
             </ul>
           </div>
 
@@ -81,7 +77,7 @@ export const AlphabetteQuotaExceededModal: React.FC<AlphabetteQuotaExceededModal
               className="w-full py-3 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-md active:scale-98 text-xs sm:text-sm"
             >
               <Crown className="w-4 h-4 text-amber-400" />
-              <span>S'abonner (15 € ou 40 €/an) pour débloquer l'illimité</span>
+              <span>S'abonner (15 €/an) pour débloquer l'illimité</span>
               <ArrowRight className="w-4 h-4" />
             </button>
 
